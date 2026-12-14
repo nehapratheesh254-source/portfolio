@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neha Pratheesh | Aspiring Software Developer &amp; B.Tech CSE Student</title>
+  <meta
+    name="description"
+    content="Personal developer portfolio of Neha Pratheesh, a B.Tech Computer Science and Engineering student at Amal Jyothi College of Engineering, Kanjirappally. Explore skills, projects, education, and contact details."
+  />
+  <meta
+    name="keywords"
+    content="Neha Pratheesh, Software Developer, B.Tech CSE, Amal Jyothi College of Engineering, Kanjirappally, Computer Science Portfolio, Web Developer"
+  />
+  <meta name="author" content="Neha Pratheesh" />
+  <meta name="theme-color" content="#000000" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Neha Pratheesh | Aspiring Software Developer" />
+  <meta
+    property="og:description"
+    content="B.Tech Computer Science &amp; Engineering student at Amal Jyothi College of Engineering, Kanjirappally. Passionate about problem-solving and building meaningful software."
+  />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Neha Pratheesh | Aspiring Software Developer" />
+  <meta
+    name="twitter:description"
+    content="Personal portfolio of Neha Pratheesh — B.Tech CSE Student &amp; Tech Enthusiast."
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <!-- Google Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Neha Pratheesh",
+      "jobTitle": "B.Tech Computer Science and Engineering Student",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Amal Jyothi College of Engineering, Kanjirappally"
+      },
+      "knowsAbout": [
+        "Software Development",
+        "Python",
+        "Java",
+        "C",
+        "C++",
+        "JavaScript",
+        "Web Development"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-brand" aria-label="Neha Pratheesh Home">
+        <span class="brand-logo" aria-hidden="true">NP</span>
+        <span class="brand-text">Neha Pratheesh</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta-mobile">Let's Connect</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">
+          <span>Let's Connect</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero-section">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Learning, Internships &amp; Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hello, I'm <span class="gradient-text">Neha Pratheesh</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Aspiring Software Developer <span class="divider-pipe" aria-hidden="true">|</span>
+            B.Tech CSE Student <span class="divider-pipe" aria-hidden="true">|</span>
+            Tech Enthusiast
+          </p>
+
+          <div class="hero-typing-wrapper" aria-live="polite">
+            <span class="code-prefix" aria-hidden="true">&gt;_</span>
+            <span id="typing-text" class="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description">
+            "Passionate about technology, problem-solving, and building creative digital solutions. I enjoy learning new technologies, developing projects, and turning ideas into meaningful applications."
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <a
+              href="./assets/Neha_Pratheesh_Resume.pdf"
+              download="Neha_Pratheesh_Resume.pdf"
+              id="download-resume-btn"
+              class="btn btn-outline btn-lg"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" id="hero-socials" aria-label="Social Media Links">
+            <!-- Populated dynamically from portfolio-config.js -->
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="profile-card glass-card">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <div class="profile-frame" id="profile-frame">
+              <!-- Default sleek placeholder; replaced automatically if profileImage is set in config -->
+              <div class="profile-placeholder" aria-label="Profile image placeholder for Neha Pratheesh">
+                <div class="profile-ring" aria-hidden="true"></div>
+                <div class="profile-monogram">NP</div>
+                <span class="profile-placeholder-tag">Profile Photo Placeholder</span>
+              </div>
+            </div>
+
+            <div class="profile-meta">
+              <div class="profile-meta-row">
+                <span class="meta-label">Institution</span>
+                <span class="meta-value">AJCE Kanjirappally</span>
+              </div>
+              <div class="profile-meta-row">
+                <span class="meta-label">Program</span>
+                <span class="meta-value">B.Tech CSE</span>
+              </div>
+            </div>
+
+            <!-- Floating Code Snippet Accent -->
+            <div class="floating-code-chip" aria-hidden="true">
+              <span class="chip-dot blue"></span>
+              <code>const mindset = "always_learning";</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. About Me</span>
+          <h2 class="section-title">Get to Know Me</h2>
+          <p class="section-subtitle">
+            A glimpse into my academic journey, interests, and aspirations in software engineering.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative glass-card reveal">
+            <div class="card-accent-line" aria-hidden="true"></div>
+            <h3 class="about-heading">Passionate About Code &amp; Continuous Growth</h3>
+            <p class="about-text">
+              I am Neha Pratheesh, a Computer Science and Engineering student at Amal Jyothi College of Engineering, Kanjirappally. I am passionate about programming, software development, and exploring emerging technologies.
+            </p>
+            <p class="about-text">
+              I enjoy solving problems, working on innovative projects, and continuously improving my technical and creative skills. My goal is to become a skilled software developer and contribute to impactful technology solutions.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </span>
+                <div>
+                  <strong>Problem Solver</strong>
+                  <span>Building logical, clean solutions</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                </span>
+                <div>
+                  <strong>Curious Learner</strong>
+                  <span>Exploring modern web &amp; CS fundamentals</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-details glass-card reveal reveal-delay-1">
+            <div class="terminal-header" aria-hidden="true">
+              <span class="t-dot red"></span>
+              <span class="t-dot yellow"></span>
+              <span class="t-dot green"></span>
+              <span class="t-title">neha_profile.json</span>
+            </div>
+
+            <dl class="profile-specs">
+              <div class="spec-item">
+                <dt>Name</dt>
+                <dd>Neha Pratheesh</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Degree</dt>
+                <dd>Bachelor of Technology (B.Tech)</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Branch</dt>
+                <dd>Computer Science and Engineering</dd>
+              </div>
+              <div class="spec-item">
+                <dt>College</dt>
+                <dd>Amal Jyothi College of Engineering, Kanjirappally</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Career Interest</dt>
+                <dd>Software Development</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Profile</dt>
+                <dd><span class="pill-badge">Student / Aspiring Developer</span></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technical Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Technical Skills</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Technologies, languages, and core computer science foundations I am learning and building with.
+          </p>
+        </div>
+
+        <div class="skills-filter-bar reveal" id="skills-filter-bar" role="tablist" aria-label="Filter skills by category">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated dynamically from portfolio-config.js -->
+        </div>
+
+        <p class="editable-note reveal">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <span>Curated skill set — easily customizable in <code>js/portfolio-config.js</code> to reflect current coursework and hands-on tools.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. My Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. My Projects</span>
+          <h2 class="section-title">Academic &amp; Personal Projects</h2>
+          <p class="section-subtitle">
+            A showcase of applications and experiments. Placeholder cards are ready to be updated with live repositories and demos.
+          </p>
+        </div>
+
+        <!-- Featured Project Container -->
+        <div id="featured-project-container" class="featured-project-wrapper reveal">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Other Projects Grid -->
+        <div id="projects-grid" class="projects-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-subtitle">
+            My formal education and academic milestones in Computer Science.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <!-- Populated dynamically from portfolio-config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Certifications & Achievements Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Certifications &amp; Achievements</span>
+          <h2 class="section-title">Credentials &amp; Milestones</h2>
+          <p class="section-subtitle">
+            Technical certifications, online courses, workshops, hackathons, coding competitions, and academic achievements.
+          </p>
+        </div>
+
+        <div class="cert-filter-bar reveal" id="cert-filter-bar" role="tablist" aria-label="Filter certifications by type">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="certifications-grid" id="certifications-grid">
+          <!-- Populated dynamically from portfolio-config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06. Contact</span>
+          <h2 class="section-title">Let's Connect!</h2>
+          <p class="section-subtitle">
+            I'm always excited to connect with new people, explore opportunities, collaborate on projects, and learn something new.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Card -->
+          <div class="contact-info glass-card reveal">
+            <h3 class="contact-info-title">Get in Touch</h3>
+            <p class="contact-info-desc">
+              Whether you have a question, a project idea, an internship opportunity, or just want to say hello, feel free to reach out!
+            </p>
+
+            <div class="contact-methods" id="contact-methods">
+              <!-- Populated dynamically from portfolio-config.js -->
+            </div>
+
+            <div class="contact-availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Based in Kerala, India &bull; Open to remote &amp; on-site opportunities</span>
+            </div>
+          </div>
+
+          <!-- Working Contact Form -->
+          <form id="contact-form" class="contact-form glass-card reveal reveal-delay-1" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  maxlength="100"
+                />
+                <span class="field-error" id="error-fullName" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  maxlength="150"
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span class="required">*</span></label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="What is this regarding?"
+                required
+                minlength="3"
+                maxlength="150"
+              />
+              <span class="field-error" id="error-subject" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="required">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+                minlength="10"
+                maxlength="2000"
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-primary btn-lg btn-full">
+              <span class="btn-label">Send Message</span>
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-brand">
+            <span class="brand-logo" aria-hidden="true">NP</span>
+            <span class="brand-text">Neha Pratheesh</span>
+          </a>
+          <p class="footer-tagline">Designed with passion and creativity.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials" id="footer-socials" aria-label="Footer Social Links">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Neha Pratheesh. All rights reserved.</p>
+        <p class="footer-college">Amal Jyothi College of Engineering, Kanjirappally</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Scripts -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

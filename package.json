@@ -1,0 +1,22 @@
+{
+  "name": "neha-pratheesh-portfolio",
+  "version": "1.0.0",
+  "description": "Personal developer portfolio for Neha Pratheesh, B.Tech CSE Student at Amal Jyothi College of Engineering, Kanjirappally.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "computer-science",
+    "neha-pratheesh"
+  ],
+  "author": "Neha Pratheesh",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.7"
+  }
+}

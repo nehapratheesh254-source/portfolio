@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Neha Pratheesh Profile Placeholder">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#0a192f" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="silhouetteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad)"/>
+  <!-- Subtle grid -->
+  <g stroke="#3b82f6" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 80 H400 M0 160 H400 M0 240 H400 M0 320 H400"/>
+    <path d="M80 0 V400 M160 0 V400 M240 0 V400 M320 0 V400"/>
+  </g>
+  <!-- Glowing orbital ring -->
+  <circle cx="200" cy="200" r="158" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.45"/>
+  <!-- Stylized developer avatar silhouette -->
+  <circle cx="200" cy="152" r="54" fill="url(#silhouetteGrad)" stroke="url(#accentGrad)" stroke-width="2"/>
+  <path d="M104 345 C104 268, 145 232, 200 232 C255 232, 296 268, 296 345" fill="url(#silhouetteGrad)" stroke="url(#accentGrad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Code brackets & monogram -->
+  <text x="200" y="164" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#e0f2fe" letter-spacing="2">NP</text>
+  <text x="200" y="302" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#38bdf8" opacity="0.85">&lt;CSE / Developer /&gt;</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Featured Project Preview Placeholder">
+  <defs>
+    <linearGradient id="p1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+    <linearGradient id="p1accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#p1bg)"/>
+  <g stroke="#3b82f6" stroke-opacity="0.09" stroke-width="1">
+    <path d="M0 75 H800 M0 150 H800 M0 225 H800 M0 300 H800 M0 375 H800"/>
+    <path d="M100 0 V450 M200 0 V450 M300 0 V450 M400 0 V450 M500 0 V450 M600 0 V450 M700 0 V450"/>
+  </g>
+  <!-- Mock browser window -->
+  <rect x="70" y="55" width="660" height="340" rx="14" fill="#060d1f" stroke="#2563eb" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="70" y="55" width="660" height="36" rx="14" fill="#0b1730"/>
+  <circle cx="96" cy="73" r="5" fill="#ef4444" opacity="0.75"/>
+  <circle cx="114" cy="73" r="5" fill="#f59e0b" opacity="0.75"/>
+  <circle cx="132" cy="73" r="5" fill="#22c55e" opacity="0.75"/>
+  <rect x="220" y="65" width="360" height="16" rx="8" fill="#112240"/>
+  <!-- Dashboard cards inside -->
+  <rect x="100" y="115" width="180" height="250" rx="10" fill="#0d1b36" stroke="#1d4ed8" stroke-opacity="0.35"/>
+  <rect x="120" y="138" width="90" height="10" rx="5" fill="#3b82f6" opacity="0.7"/>
+  <rect x="120" y="162" width="130" height="8" rx="4" fill="#64748b" opacity="0.4"/>
+  <rect x="120" y="182" width="110" height="8" rx="4" fill="#64748b" opacity="0.3"/>
+  <rect x="120" y="218" width="140" height="34" rx="6" fill="url(#p1accent)" opacity="0.25"/>
+  <rect x="120" y="264" width="140" height="34" rx="6" fill="#1e293b" opacity="0.6"/>
+  <rect x="120" y="310" width="140" height="34" rx="6" fill="#1e293b" opacity="0.6"/>
+
+  <rect x="302" y="115" width="398" height="120" rx="10" fill="#0d1b36" stroke="#22d3ee" stroke-opacity="0.3"/>
+  <path d="M326 205 L385 170 L440 185 L505 140 L570 160 L640 130 L678 145" fill="none" stroke="url(#p1accent)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="505" cy="140" r="5" fill="#22d3ee"/>
+  <circle cx="640" cy="130" r="5" fill="#22d3ee"/>
+
+  <rect x="302" y="252" width="190" height="113" rx="10" fill="#0d1b36" stroke="#1d4ed8" stroke-opacity="0.3"/>
+  <rect x="510" y="252" width="190" height="113" rx="10" fill="#0d1b36" stroke="#1d4ed8" stroke-opacity="0.3"/>
+  <text x="397" y="314" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="14" fill="#93c5fd">FEATURED UI</text>
+  <text x="605" y="314" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="14" fill="#67e8f9">API / DATA</text>
+</svg>
